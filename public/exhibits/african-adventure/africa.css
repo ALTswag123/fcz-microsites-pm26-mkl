@@ -2,37 +2,6 @@ body {
     background-color: beige;
     margin: 0;
 }
-
-.fcz-header-container {
-    display: flex;
-    background-color: white;
-    height: 104px;
-    width: 100%;
-    justify-content: space-between;
-    align-items: center;
-    flex-direction: row;
-    padding: 8px;
-}
-.fcz-nav-list {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-}
-
-.fcz-nav-list * {
-    margin: 8px;
-    list-style: none;
-}
-
-.fcz-nav-list li a {
-    text-decoration: none;
-    color: black;
-}
-
-.fcz-logo {
-    height: 104px;
-}
-
 #video-main {
     width: max-content;
     height: 90vh;
