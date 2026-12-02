@@ -1,20 +1,25 @@
 
 ul {
-    list-style: none;
+    list-style: block;
     margin: 0;
     padding: 0;
     overflow: hidden;
-    background-color: #333333;
+    background-color: #000000;
 }
 
 ul li {
-    float: left;
+    display: flex;
+    left: 100px;
 }
 
 ul li a {
     display: block;
-    color: white;
-    text-align: center;
+    color: rgb(255, 255, 255);
+    
     padding: 14px 16px;
-    text-decoration: none;
+    
+}
+header {
+    display: block;
+    unicode-bidi: isolate;
 }
