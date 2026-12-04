@@ -122,11 +122,20 @@ body {
     padding: 32px;
 }
 
-#animals-top h2 {
-    color: white;
+#animals-top {
     background-color: #50845D;
     width: 1361px;
     height: 104px;
+    align-self: center;
+    justify-self: center;
+    margin: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#animals-top h2 {
+    color: white;
     text-align: center;
     justify-self: center;
     align-self: center;
