@@ -78,7 +78,8 @@
 
 
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
+    
     .fcz-header-container {
         flex-direction: column;
         gap: 15px;
@@ -98,4 +99,5 @@
         text-align: center;
         box-sizing: border-box;
     }
+}
 
