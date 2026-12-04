@@ -1,13 +1,17 @@
 
+
 .fcz-site-header {
     width: 100%;
-    background-color: #ffff;
+    background-color: #ffffff;
     position: relative;
     z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
 
 .fcz-header-container {
     width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
     min-height: 125px;
     padding: 15px 30px;
     box-sizing: border-box;
@@ -17,16 +21,17 @@
     justify-content: space-between;
 }
 
-.fcz-header-logo {
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-    color: #000000;
-}
-
 .fcz-logo-link {
     display: flex;
     align-items: center;
+    text-decoration: none;
+}
+
+
+.fcz-logo {
+    max-height: 85px;
+    width: auto;
+    object-fit: contain;
 }
 
 .fcz-main-nav {
@@ -58,6 +63,7 @@
 
     border-bottom: 4px solid transparent;
     transition: 0.5s ease-in-out;
+    border-radius: 4px 4px 0 0;
 }
 
 .fcz-nav-link:hover {
@@ -70,7 +76,26 @@
     border-bottom-color: #2b1212;
 }
 
-.fcz-nav-link {
-    background-color: #6ac653;
-    border-bottom-color: #2b1212
+
+
+@media (max-width: 768px) {
+    .fcz-header-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .fcz-nav-list {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .fcz-nav-link {
+        display: block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
 }
