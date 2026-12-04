@@ -123,7 +123,7 @@ body {
 }
 
 #animals-top {
-    background-color: #50845D;
+    background-color: #43642B;
     width: 1361px;
     height: 104px;
     align-self: center;
@@ -141,4 +141,8 @@ body {
     align-self: center;
     font-family: "Inter", sans-serif;
     font-size: 48px;
+}
+
+h3 a:hover {
+    color: rgb(176, 176, 176);
 }
