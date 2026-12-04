@@ -142,3 +142,7 @@ body {
     font-family: "Inter", sans-serif;
     font-size: 48px;
 }
+
+h3 a:hover {
+    color: rgb(176, 176, 176);
+}
