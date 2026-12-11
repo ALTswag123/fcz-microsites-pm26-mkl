@@ -1,9 +1,5 @@
 :root {
-    --fcz-primary-green: #1C3B2B;
-    --fcz-jungle-green: #2E5A44;
-    --fcz-terracotta: #D96B27;
-    --fcz-gold-accent: #E5A83B;
-    --fcz-cream-bg: #F6F3EC;
+     --fcz-cream-bg: #F6F3EC;
     --fcz-charcoal-text: #222222;
     --fcz-font-heading: Georgia, serif;
     --fcz-font-body: system-ui, -apple-system, sans-serif;
