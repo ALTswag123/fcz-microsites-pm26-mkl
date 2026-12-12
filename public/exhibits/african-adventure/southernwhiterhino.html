@@ -4,18 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Southern White Rhino Dossier</title>
+    <link rel="stylesheet" href="Nav-Bar.css">
     <link rel="stylesheet" href="animalpages.css">
 </head>
-<body>
-    <header>
-        <h1>Species Page: Southern White Rhino</h1>
+<body id="top">
+    <header class="fcz-site-header">
+        <div class="fcz-header-container">
+            <a href="african-adventure.html" class="fcz-logo-link" aria-label="Fresno Chaffee Zoo Home">
+                <img src="assets/images/fcz.jpg" alt="Fresno Chaffee Zoo Logo" class="fcz-logo">
+            </a>
+            <nav class="fcz-main-nav" aria-label="Main Navigation">
+                <ul class="fcz-nav-list">
+                    <li><a href="african-adventure.html" class="fcz-nav-link">Home</a></li>
+                    <li><a href="african-adventure.html" class="fcz-nav-link">Exhibit Portal</a></li>
+                    <li><a href="https://fcz.org/plan-your-visit/" class="fcz-nav-link" target="_blank" rel="noopener">Plan Your Visit</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <nav aria-label="Primary Navigation">
-        <ul>
-            <li><a href="african-adventure.html">Home</a></li>
-        </ul>
-    </nav>
+    <div class="species-banner">
+        <h1>Species Page: Southern White Rhino</h1>
+    </div>
 
     <main>
         <article>
@@ -97,9 +107,29 @@
         </article>
     </main>
 
-    <footer>
-        <p id="ref1">[1] Conservation status reference.</p>
-        <p id="ref2">[2] Physical traits and markings reference.</p>
+    <footer class="fcz-footer">
+        <div class="fcz-footer-inner">
+            <div class="fcz-footer-info">
+                <img src="assets/images/fcz.jpg" alt="Fresno Chaffee Zoo Logo" class="fcz-footer-logo">
+                <p><strong>Fresno Chaffee Zoo</strong></p>
+                <p>894 West Belmont Ave.<br>Fresno, California 93728</p>
+                <p>(559) 498-5910</p>
+                <p id="ref1">[1] Conservation status reference.</p>
+                <p id="ref2">[2] Physical traits and markings reference.</p>
+            </div>
+
+            <nav class="fcz-footer-links" aria-label="Footer Links">
+                <a href="african-adventure.html">African Adventure</a>
+                <a href="https://fcz.org/plan-your-visit/" target="_blank" rel="noopener">Plan Your Visit</a>
+                <a href="https://fcz.org/" target="_blank" rel="noopener">Zoo Home</a>
+                <a href="https://fcz.org/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>
+            </nav>
+
+            <a href="#top" class="fcz-back-to-top" aria-label="Back to top">
+                <span aria-hidden="true">^</span>
+                <span>BACK TO TOP</span>
+            </a>
+        </div>
     </footer>
 </body>
 </html>

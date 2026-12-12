@@ -1,132 +1,112 @@
 :root {
-     --fcz-cream-bg: #F6F3EC;
-    --fcz-charcoal-text: #222222;
-    --fcz-font-heading: Georgia, serif;
-    --fcz-font-body: system-ui, -apple-system, sans-serif;
+    --fcz-green: #1C3B2B;
+    --fcz-jungle: #2E5A44;
+    --fcz-terracotta: #D96B27;
+    --fcz-gold: #E5A83B;
+    --fcz-cream: #F6F3EC;
+    --fcz-ink: #222222;
 }
 
 .fcz-site-header {
     width: 100%;
-    background-color: var(--fcz-primary-green);
+    background-color: #ffffff;
     border-bottom: 4px solid var(--fcz-terracotta);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
     position: relative;
     z-index: 1000;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 
 .fcz-header-container {
     width: 100%;
-    max-width: 1200px;
+    max-width: 1385px;
     margin: 0 auto;
-    padding: 15px;
-    box-sizing: border-box;
+    padding: 10px 20px;
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 15px;
-    text-align: center;
+    justify-content: space-between;
+    gap: 12px 24px;
 }
 
 .fcz-logo-link {
-    display: flex;
+    display: inline-flex;
     align-items: center;
+    margin-right: auto;
     text-decoration: none;
+    flex-shrink: 0;
 }
 
 .fcz-logo {
-    max-height: 75px;
+    height: 72px;
     width: auto;
+    max-width: none;
+    max-height: none;
+    display: block;
     object-fit: contain;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
 }
 
 .fcz-main-nav {
     display: flex;
     align-items: center;
-    width: 100%;
+    background-color: transparent;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
 }
 
 .fcz-nav-list {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
     list-style: none;
     margin: 0;
     padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 22px;
 }
 
 .fcz-nav-link {
-    display: block;
-    width: 100%;
-    padding: 12px 18px;
-    box-sizing: border-box;
-    font-family: var(--fcz-font-body);
+    display: inline-block;
+    padding: 10px 4px;
+    font-family: system-ui, -apple-system, sans-serif;
     font-size: 14px;
     font-weight: 700;
-    color: var(--fcz-cream-bg);
-    text-decoration: none;
     text-transform: uppercase;
-    letter-spacing: 0.5px;
-    border-bottom: 4px solid transparent;
-    border-radius: 4px 4px 0 0;
-    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    letter-spacing: 0.6px;
+    text-decoration: none;
+    color: var(--fcz-green);
+    border-bottom: 3px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 .fcz-nav-link:hover,
 .fcz-nav-link:focus-visible {
-    background-color: var(--fcz-terracotta);
-    border-bottom-color: var(--fcz-gold-accent);
-    color: #ffffff;
+    color: var(--fcz-terracotta);
+    border-bottom-color: var(--fcz-terracotta);
 }
 
 .fcz-nav-link.active {
-    background-color: var(--fcz-jungle-green);
-    border-bottom-color: var(--fcz-gold-accent);
-    color: #ffffff;
+    color: var(--fcz-green);
+    border-bottom-color: var(--fcz-gold);
 }
 
-@media screen and (min-width: 768px) {
+@media (min-width: 768px) {
     .fcz-header-container {
-        flex-direction: row;
-        justify-content: space-between;
-        min-height: 110px;
-        padding: 15px 24px;
-        text-align: left;
-    }
-
-    .fcz-main-nav {
-        width: auto;
-    }
-
-    .fcz-nav-list {
-        flex-direction: row;
-        width: auto;
-        gap: 14px;
-    }
-
-    .fcz-nav-link {
-        display: inline-block;
-        width: auto;
-        padding: 10px 14px;
-    }
-}
-
-@media screen and (min-width: 1024px) {
-    .fcz-header-container {
-        min-height: 125px;
-        padding: 15px 30px;
+        flex-wrap: nowrap;
+        padding: 12px 32px;
     }
 
     .fcz-logo {
-        max-height: 85px;
+        height: 78px;
     }
 
     .fcz-nav-list {
-        gap: 20px;
-    }
-
-    .fcz-nav-link {
-        padding: 12px 18px;
+        flex-wrap: nowrap;
+        gap: 28px;
     }
 }
