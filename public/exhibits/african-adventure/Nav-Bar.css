@@ -1,10 +1,10 @@
 :root {
-    --fcz-green: #1C3B2B;
-    --fcz-jungle: #2E5A44;
+    --fcz-primary-green: #1C3B2B;
+    --fcz-jungle-green: #2E5A44;
     --fcz-terracotta: #D96B27;
-    --fcz-gold: #E5A83B;
-    --fcz-cream: #F6F3EC;
-    --fcz-ink: #222222;
+    --fcz-gold-accent: #E5A83B;
+    --fcz-cream-bg: #F6F3EC;
+    --fcz-charcoal-text: #222222;
 }
 
 .fcz-site-header {
@@ -31,9 +31,14 @@
 .fcz-logo-link {
     display: inline-flex;
     align-items: center;
-    margin-right: auto;
     text-decoration: none;
     flex-shrink: 0;
+    border-radius: 4px;
+}
+
+.fcz-logo-link:focus-visible {
+    outline: 2px solid var(--fcz-primary-green);
+    outline-offset: 3px;
 }
 
 .fcz-logo {
@@ -79,7 +84,8 @@
     text-transform: uppercase;
     letter-spacing: 0.6px;
     text-decoration: none;
-    color: var(--fcz-green);
+    white-space: nowrap;
+    color: var(--fcz-primary-green);
     border-bottom: 3px solid transparent;
     transition: color 0.2s ease, border-color 0.2s ease;
 }
@@ -90,9 +96,15 @@
     border-bottom-color: var(--fcz-terracotta);
 }
 
+.fcz-nav-link:focus-visible {
+    outline: 2px solid var(--fcz-primary-green);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
 .fcz-nav-link.active {
-    color: var(--fcz-green);
-    border-bottom-color: var(--fcz-gold);
+    color: var(--fcz-primary-green);
+    border-bottom-color: var(--fcz-terracotta);
 }
 
 @media (min-width: 768px) {
